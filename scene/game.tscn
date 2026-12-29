@@ -1,25 +1,27 @@
 [gd_scene format=3 uid="uid://ncrdads448vr"]
 
-[ext_resource type="PackedScene" uid="uid://tqo3oiee2yeu" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://tqo3oiee2yeu" path="res://entities/player.tscn" id="1_itxqv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
 size = Vector2(1152, 40)
 
-[node name="Main" type="Node2D" unique_id=1218978289]
+[node name="Game" type="Node2D" unique_id=1218978289]
 
 [node name="Piso 1" type="StaticBody2D" parent="." unique_id=638900083]
 position = Vector2(576, 628)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Piso 1" unique_id=234989925]
+position = Vector2(-1, -33)
 shape = SubResource("RectangleShape2D_0xm2m")
+debug_color = Color(0.25882354, 1, 0.30980393, 0.41960785)
 
 [node name="ColorRect" type="ColorRect" parent="Piso 1" unique_id=1055096691]
 offset_left = -576.0
 offset_top = -20.0
-offset_right = 576.0
-offset_bottom = 20.0
-color = Color(0.34479797, 0.050061703, 1, 1)
+offset_right = -576.0
+offset_bottom = -20.0
+color = Color(0.34509805, 0.93333334, 1, 1)
 metadata/_edit_use_anchors_ = true
 
-[node name="Player" parent="." unique_id=969860428 instance=ExtResource("1_ig7tw")]
-position = Vector2(9, -47)
+[node name="Player" parent="." unique_id=969860428 instance=ExtResource("1_itxqv")]
+position = Vector2(8, 567)

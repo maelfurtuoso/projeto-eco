@@ -2,7 +2,7 @@ extends CharacterBody2D
 
 @onready var animated: AnimatedSprite2D = $AnimatedSprite2D
 
-@export var speed: float = 40.0
+@export var speed: float = 80.0
 @export var jump_velocity: float = -300.0
 @export var coyote_time: float = 0.1
 @export var jump_buffer_time: float = 0.1

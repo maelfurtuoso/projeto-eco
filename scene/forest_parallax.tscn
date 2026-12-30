@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://c17xq8pfftmco"]
+
+[ext_resource type="Texture2D" uid="uid://bke0emuor2s2i" path="res://sprites/tilesets/Grassland/Background parts/5 - Sky_color.png" id="1_l41hd"]
+[ext_resource type="Texture2D" uid="uid://cg8uftd1hibk" path="res://sprites/tilesets/Grassland/Background parts/4 - Cloud_cover_2.png" id="2_f2tf5"]
+[ext_resource type="Texture2D" uid="uid://ceor48pdt5lch" path="res://sprites/tilesets/Grassland/Background parts/3 - Cloud_cover_1.png" id="3_370n5"]
+[ext_resource type="Texture2D" uid="uid://b75mpgnswhd2" path="res://sprites/tilesets/Grassland/Background parts/2 - Hills.png" id="4_kbgmb"]
+[ext_resource type="Texture2D" uid="uid://dq1lb58isxy6o" path="res://sprites/tilesets/Grassland/Background parts/1 - Foreground_scenery.png" id="5_w1fwh"]
+
+[node name="Forest_Parallax" type="Parallax2D" unique_id=554476280]
+z_index = -1
+
+[node name="5" type="Parallax2D" parent="." unique_id=1766590049]
+z_index = -1
+scroll_scale = Vector2(0, 0)
+repeat_size = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="5" unique_id=497470688]
+texture_repeat = 2
+texture = ExtResource("1_l41hd")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
+
+[node name="4" type="Parallax2D" parent="." unique_id=2040342473]
+z_index = -1
+scroll_scale = Vector2(0.1, 0.05)
+repeat_size = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="4" unique_id=782150212]
+texture_repeat = 2
+texture = ExtResource("2_f2tf5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
+
+[node name="3" type="Parallax2D" parent="." unique_id=1249997372]
+z_index = -1
+scroll_scale = Vector2(0.2, 0.1)
+repeat_size = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="3" unique_id=1533023476]
+texture_repeat = 2
+texture = ExtResource("3_370n5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
+
+[node name="2" type="Parallax2D" parent="." unique_id=1111261685]
+z_index = -1
+scroll_scale = Vector2(0.3, 0.15)
+repeat_size = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="2" unique_id=104635737]
+texture_repeat = 2
+texture = ExtResource("4_kbgmb")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
+
+[node name="1" type="Parallax2D" parent="." unique_id=1377597485]
+z_index = -1
+scroll_scale = Vector2(0.4, 0.2)
+repeat_size = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="1" unique_id=817216076]
+texture_repeat = 2
+texture = ExtResource("5_w1fwh")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)

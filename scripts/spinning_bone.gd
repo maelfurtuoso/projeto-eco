@@ -1,0 +1,25 @@
+extends Area2D
+
+var speed = 60
+var direction = 1
+
+@onready var animated: AnimatedSprite2D = $AnimatedSprite2D
+@onready var collision: CollisionShape2D = $CollisionShape2D
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	position.x += speed * direction * delta
+	#position.y += speed * delta
+
+func set_direction(skeleton_direction):
+	direction = skeleton_direction
+	animated.flip_h = direction < 0
+
+func _on_self_destruct_timer_timeout() -> void:
+	queue_free()
+
+func _on_area_entered(_area: Area2D) -> void:
+	queue_free()
+
+func _on_body_entered(_body: Node2D) -> void:
+	queue_free()

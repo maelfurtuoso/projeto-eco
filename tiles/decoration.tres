@@ -59,27 +59,41 @@ texture = ExtResource("2_k56fq")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xwcet"]
 texture = ExtResource("3_b4fdq")
-0:0/size_in_atlas = Vector2i(7, 6)
-0:0/0 = 0
-0:0/0/texture_origin = Vector2i(0, 8)
 8:0/size_in_atlas = Vector2i(7, 6)
 8:0/0 = 0
 8:0/0/texture_origin = Vector2i(0, 8)
+8:0/0/z_index = -1
+0:0/size_in_atlas = Vector2i(7, 6)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 8)
+0:0/0/z_index = -1
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_b4fdq"]
 texture = ExtResource("4_k56fq")
 11:2/0 = 0
+11:2/0/z_index = 2
 12:2/0 = 0
+12:2/0/z_index = 2
 13:2/0 = 0
+13:2/0/z_index = 2
 14:2/0 = 0
+14:2/0/z_index = 2
 15:2/0 = 0
+15:2/0/z_index = 2
 5:3/0 = 0
+5:3/0/z_index = 2
 6:3/0 = 0
+6:3/0/z_index = 2
 7:3/0 = 0
+7:3/0/z_index = 2
 9:3/0 = 0
+9:3/0/z_index = 2
 11:3/0 = 0
+11:3/0/z_index = 2
 13:3/0 = 0
+13:3/0/z_index = 2
 15:3/0 = 0
+15:3/0/z_index = 2
 12:5/animation_separation = Vector2i(1, 0)
 12:5/animation_frame_0/duration = 1.0
 12:5/animation_frame_1/duration = 1.0
@@ -91,9 +105,12 @@ texture = ExtResource("4_k56fq")
 12:6/0 = 0
 12:6/0/z_index = 2
 12:7/0 = 0
+12:7/0/z_index = 2
 14:7/0 = 0
+14:7/0/z_index = 2
 1:1/size_in_atlas = Vector2i(3, 3)
 1:1/0 = 0
+1:1/0/z_index = 2
 
 [resource]
 physics_layer_0/collision_layer = 1
